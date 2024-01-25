@@ -10,7 +10,7 @@ The project goal of this lab was to become comfortable with the lab equipment th
 
 Connect the DMM alligator clamps to both ends of the resistor and set the DMM to measure Ohms. Compare the measured value to the expected value and check if it falls within the resistor's tolerance. Repeat for all 4 resistors.
 
-![Resistor Setup](https://github.com/Feffle/BAE305-SP24-Lab1/blob/main/Images/Lab%201/0001.jpg)
+![Resistor Setup](https://github.com/elibarrow/BAE305-SP24-Lab2/blob/main/Series%20Circuit%20Schematic.png)
 
 Connect the DMM alligator clamps to both ends of the capacitors and set the DMM to measure Farads. Compare the measured value to the expected value and check if it falls within the capacitor's tolerance if it has one. Repeat for all 4 capacitors.
 
